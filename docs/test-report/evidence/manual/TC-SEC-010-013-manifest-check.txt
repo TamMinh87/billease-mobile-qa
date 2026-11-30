@@ -1,0 +1,15 @@
+Manifest check (aapt dump of the release APK): billease.apks
+  package: name='ph.billeasev2.mobile' versionCode='1164305' versionName='4.72.1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+  Signer #1 certificate DN: CN=Georg Steiger, O=First Digital Finance Corporation, L=Makati, ST=NCR, C=PH
+  Run: 2026-11-27T17:16:04Z
+
+TC-SEC-010  PASS         No cleartext HTTP
+    network_security_config: cleartextTrafficPermitted=false; trust anchors: system only
+TC-SEC-011  PASS         Backup disabled
+    android:allowBackup=false
+TC-SEC-012  PASS         Release build not debuggable
+    android:debuggable not set (defaults to false for release)
+TC-SEC-013  OBSERVATION  No test/debug entry points
+    Found in manifest (exported activities): "billeasetest2" "debugger" (OBS-002)
+
+Failures: 0

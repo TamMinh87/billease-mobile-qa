@@ -1,0 +1,11 @@
+Sign Up email field: format-only probe (2026-11-27, Android 16 emulator, app 4.72.1)
+Mobile was "abc" (invalid) and consent unticked, so Sign up could not start a registration.
+Result = whether "Invalid email address" was shown after tapping Sign up.
+
+bq7x3k+1@gmail.com         accept
+bq7x3k@yopmail.com         accept
+.bq7x3k@example.com        accept   <- BUG-007
+bq..7x3k@example.com       accept   <- BUG-007
+bq7x3k@-example.com        accept   <- BUG-007
+bq7x3k@127.0.0.1           accept   <- BUG-007
+bq7x3k.@example.com        REJECT

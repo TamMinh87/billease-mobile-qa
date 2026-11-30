@@ -1,0 +1,8 @@
+node_modules/
+.env
+apps/*
+!apps/.gitkeep
+artifacts/
+allure-results/
+allure-report/
+.DS_Store

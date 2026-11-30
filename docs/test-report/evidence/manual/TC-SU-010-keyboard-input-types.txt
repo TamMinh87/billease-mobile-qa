@@ -1,0 +1,9 @@
+Focused-field inputType from `adb shell dumpsys input_method` (2026-11-28, app 4.72.1)
+
+Sign Up  / Mobile            0x2     TYPE_CLASS_NUMBER                      -> numeric keyboard  (PASS)
+Sign Up  / Email             0x8021  TEXT | EMAIL_ADDRESS | AUTO_CORRECT    -> email keyboard    (PASS)
+Login    / Mobile/Email      0x8021  TEXT | EMAIL_ADDRESS | AUTO_CORRECT
+Login    / Password          0x8081  TEXT | PASSWORD | AUTO_CORRECT         (OBS-005: auto-correct flag on a password field)
+Forgot   / Mobile/Email      0x8001  TEXT | AUTO_CORRECT                    (OBS-005: plain text, not email/phone)
+
+Automated for Sign Up as TC-SU-010.
