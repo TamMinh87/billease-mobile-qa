@@ -9,6 +9,7 @@ Manual test cases, a bug report and an Appium automation suite for the BillEase 
 |---|---|
 | Test cases + results per platform | [`docs/test-cases.md`](docs/test-cases.md) |
 | Test execution report (Android) with evidence for every executed case | [`docs/test-report/android-test-report.md`](docs/test-report/android-test-report.md) |
+| Screen recording of the automated tests (Android, P1 + P2) | [`docs/test-report/android-p1-p2-recording.mp4`](docs/test-report/android-p1-p2-recording.mp4) |
 | Bug report | [`docs/bug-report.md`](docs/bug-report.md) |
 | Framework overview (2-minute read) | [`docs/framework-overview.md`](docs/framework-overview.md) |
 | Proposal: BrowserStack, GitHub Actions, Slack | [`docs/ci-browserstack-proposal.md`](docs/ci-browserstack-proposal.md) |
@@ -116,16 +117,16 @@ Appium and the drivers (`uiautomator2`, `xcuitest`) are project dependencies; th
 
 ### Latest Android run
 
-84 automated tests (data-driven cases expanded): **74 passed, 10 failed**. All 10 failures are tests that reproduce known bugs. Full per-test results with a screenshot for each test: [`docs/test-report/android-test-report.md`](docs/test-report/android-test-report.md).
+2026-11-30, Pixel 7 emulator (Android 16): all **P1 and P2** tests, 57 of the 84 automated tests. **54 passed, 3 failed**, and all 3 failures are tests that reproduce known bugs (BUG-003 twice, BUG-004). The P3/P4 tests were left out to keep the run and the recording short. Per-test results with a screenshot for each test: [`docs/test-report/android-test-report.md`](docs/test-report/android-test-report.md). Screen recording of the run: [`docs/test-report/android-p1-p2-recording.mp4`](docs/test-report/android-p1-p2-recording.mp4) (16 min).
 
 | Spec | Tests | Pass | Fail |
 |---|---|---|---|
-| onboarding.spec.js | 2 | 2 | 0 |
-| login.spec.js | 20 | 17 | 3 (BUG-001, BUG-002, BUG-003) |
-| forgotPassword.spec.js | 18 | 16 | 2 (BUG-003, BUG-005) |
-| signUp.spec.js | 14 | 13 | 1 (BUG-004) |
-| emailVariants.spec.js | 22 | 18 | 4 (BUG-007) |
-| security.spec.js | 8 | 8 | 0 |
+| login.spec.js | 14 | 13 | 1 (BUG-003) |
+| forgotPassword.spec.js | 16 | 15 | 1 (BUG-003) |
+| signUp.spec.js | 12 | 11 | 1 (BUG-004) |
+| emailVariants.spec.js | 7 | 7 | 0 |
+| security.spec.js | 7 | 7 | 0 |
+| onboarding.spec.js | 1 | 1 | 0 |
 
 ## iOS: setup and run
 

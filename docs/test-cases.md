@@ -10,7 +10,7 @@ Scope: **Login**, **Forgot Password**, **Sign Up**.
 | OS | Android 16 (API 36) | |
 | App | BillEase 4.72.1 (versionCode 1164305), `ph.billeasev2.mobile` | |
 | Network | Wi-Fi (production backend) | |
-| Executed | 2026-11-27 – 2026-11-28 | |
+| Executed | 2026-11-27 – 2026-11-30 (automated P1 + P2 run: 2026-11-30) | |
 
 ## Ground rules applied (from the brief)
 
@@ -154,5 +154,5 @@ Scope limits: production app and backend, so no brute force, no traffic intercep
 | Security | 17 | 10 | 1 | 2 | 2 | 2 |
 | **Total** | **79** | **46** | **9** | **18** | **3** | **3** |
 
-Data-driven cases count once here. The automated run expands them to 84 tests. Per-test results and evidence: [`test-report/android-test-report.md`](test-report/android-test-report.md).
+Data-driven cases count once here. Expanded, they give 84 automated tests; the latest run covers the 57 P1 and P2 tests. Per-test results and evidence: [`test-report/android-test-report.md`](test-report/android-test-report.md).
 iOS: not executed yet. See README → *iOS status*.
